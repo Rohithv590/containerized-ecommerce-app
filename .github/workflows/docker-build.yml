@@ -1,0 +1,15 @@
+name: Build Docker Image
+
+on:
+  push:
+    branches: [ main ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build Docker image
+        working-directory: ./backend
+        run: |
+          docker build -t rohith/ecommerce-backend:${{ github.sha }} .

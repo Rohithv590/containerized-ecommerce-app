@@ -1,0 +1,1 @@
+// placeholder routes file (not required for this simple scaffold)
